@@ -1,5 +1,5 @@
 001 Unchanged
 002 Changed in main
 003 Changed in branch - 1
-004 Changed in both
+004 Changed in both - branch amendment
 005 Unchanged
